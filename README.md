@@ -10,7 +10,7 @@ leave-one-subject-out cross-validation, and computes the statistics reported in 
 
 ## Data access
 
-The data is not part of this repository. To get access, email Bardia Dehbasti (bardia.dehbasti@torontomu.ca). Access is
+The data is not part of this repository. To get access, email Dr. Naimul Khan (n77khan@torontomu.ca). Access is
 subject to the study's ethics approval.
 
 Place the files you receive in `data/`:
